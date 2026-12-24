@@ -1,0 +1,30 @@
+{
+  "name": "sails-hook-plandalf",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "Plandalf",
+  "description": "Plandalf Buy buttons, inline Checkouts and Deadline timers for Sails templates",
+  "repository": "github:plandalf/sails-hook-plandalf",
+  "keywords": [
+    "sails-hook",
+    "sails",
+    "checkout",
+    "plandalf"
+  ],
+  "type": "commonjs",
+  "main": "./src/index.js",
+  "files": [
+    "src",
+    "CHANGELOG.md",
+    "logo.png"
+  ],
+  "peerDependencies": {
+    "sails": "^1.5.0"
+  },
+  "scripts": {
+    "test": "node --test test.mjs"
+  },
+  "sails": {
+    "isHook": true
+  }
+}
